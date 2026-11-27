@@ -12,11 +12,11 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-16 h-16 rounded-full bg-white p-1 border-2 border-[#0284c7] shrink-0 flex items-center justify-center shadow-md">
-                <img src="/logo.jpg" alt="SFMC Logo" className="w-full h-full object-contain rounded-full" />
+                <img src="/logo.jpg" alt="Consult Medico-Legal Logo" className="w-full h-full object-contain rounded-full" />
               </div>
               <div>
-                <span className="font-heading text-xl font-black text-white tracking-wider block">SELVAS</span>
-                <span className="text-[10px] text-sky-300 font-extrabold tracking-widest uppercase block">Forensic Medical Centre</span>
+                <span className="font-heading text-xl font-black text-white tracking-wider block">CONSULT</span>
+                <span className="text-[10px] text-sky-300 font-extrabold tracking-widest uppercase block">MEDICO-LEGAL</span>
               </div>
             </div>
             <p className="text-xs text-sky-100 leading-relaxed font-medium">
@@ -39,7 +39,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/about" className="hover:text-sky-300 transition-colors flex items-center gap-2">
-                  <ArrowRight size={12} className="text-sky-400" /> About Selvas Forensic
+                  <ArrowRight size={12} className="text-sky-400" /> About Consult Medico-Legal
                 </Link>
               </li>
               <li>
@@ -79,7 +79,7 @@ const Footer = () => {
             <ul className="space-y-3 text-xs font-medium">
               <li className="flex items-start gap-3">
                 <MapPin size={16} className="text-sky-400 shrink-0 mt-0.5" />
-                <span>Selvas Forensic Medical Centre, Online Case Review & Consultation Hub, Available Across India.</span>
+                <span>Consult Medico-Legal, Online Case Review & Consultation Hub, Available Across India.</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-sky-400 shrink-0" />
@@ -97,11 +97,11 @@ const Footer = () => {
         {/* Disclaimer */}
         <div className="mt-12 pt-6 border-t border-[#0ea5e9]/30 text-[11px] text-sky-100 leading-relaxed font-medium">
           <p className="mb-2">
-            <span className="font-bold text-white">LEGAL DISCLAIMER:</span> Information provided by Selvas Forensic Medical Centre is intended strictly for expert opinion, case reconstruction, and medico-legal consultation purposes. Online consultations are conducted securely with strict confidentiality standards across India.
+            <span className="font-bold text-white">LEGAL DISCLAIMER:</span> Information provided by Consult Medico-Legal is intended strictly for expert opinion, case reconstruction, and medico-legal consultation purposes. Online consultations are conducted securely with strict confidentiality standards across India.
           </p>
           <div className="flex flex-col sm:flex-row justify-between items-center gap-3 pt-4 text-sky-200">
             <div>
-              © {new Date().getFullYear()} SELVAS FORENSIC MEDICAL CENTRE. All Rights Reserved.
+              © {new Date().getFullYear()} CONSULT MEDICO-LEGAL. All Rights Reserved.
             </div>
             <div className="flex gap-4">
               <span>Privacy Policy</span>

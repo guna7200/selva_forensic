@@ -18,7 +18,7 @@ const AboutUs = () => {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#082f49]/95 border-2 border-sky-300 text-sky-200 text-xs font-black uppercase tracking-wider shadow-2xl">
-            <ShieldCheck size={18} /> About Selvas Forensic Medical Centre
+            <ShieldCheck size={18} /> About Consult Medico-Legal
           </div>
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white font-heading drop-shadow-[0_4px_12px_rgba(0,0,0,0.9)]">
             Pioneering Medico-Legal & Forensic Excellence
@@ -37,7 +37,7 @@ const AboutUs = () => {
               Bridging Medicine, Forensic Science & crime investigation.
             </h2>
             <p className="text-slate-100 text-sm sm:text-base leading-relaxed">
-              At <strong>Selvas Forensic Medical Centre</strong>, we specialize in reviewing complex medico-legal cases where medical records, post-mortem findings, and toxicology data form the bedrock of legal decisions.
+              At <strong>Consult Medico-Legal</strong>, we specialize in reviewing complex medico-legal cases where medical records, post-mortem findings, and toxicology data form the bedrock of legal decisions.
             </p>
             <p className="text-slate-200 text-xs sm:text-sm leading-relaxed">
               When sudden death, critical illness claims, or alleged medical negligence occur, interpretation of medical records is paramount. Our objective forensic reconstruction clarifies what happened medically, what was documented, what is legally defensible, and what remains unexplained.

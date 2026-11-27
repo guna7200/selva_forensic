@@ -30,10 +30,10 @@ if (empty($name) || empty($phone) || empty($message)) {
 }
 
 $to = "forensicselva@gmail.com";
-$subject = "New Case Consultation Request - " . $name . " [SELVAS]";
+$subject = "New Case Consultation Request - " . $name . " [Consult Medico-Legal]";
 
 $email_body = "=================================================\n";
-$email_body .= "SELVAS FORENSIC MEDICAL CENTRE - INQUIRY\n";
+$email_body .= "CONSULT MEDICO-LEGAL - INQUIRY\n";
 $email_body .= "=================================================\n\n";
 $email_body .= "Client Name: " . $name . "\n";
 $email_body .= "Phone: " . $phone . "\n";
@@ -42,10 +42,10 @@ $email_body .= "Category: " . $category . "\n\n";
 $email_body .= "Case Summary / Questions:\n";
 $email_body .= $message . "\n\n";
 $email_body .= "=================================================\n";
-$email_body .= "Sent from website: https://selvasforensicmedicalcentre.com\n";
+$email_body .= "Sent from website: https://consultmedicolegal.com\n";
 $email_body .= "Date & Time: " . date("d-M-Y H:i:s") . " IST\n";
 
-$headers = "From: noreply@selvasforensicmedicalcentre.com\r\n";
+$headers = "From: noreply@consultmedicolegal.com\r\n";
 if (!empty($email) && filter_var($email, FILTER_VALIDATE_EMAIL)) {
     $headers .= "Reply-To: " . $email . "\r\n";
 }

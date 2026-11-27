@@ -36,7 +36,7 @@ const ContactUs = () => {
       formPayload.append('category', categoryLabels[formData.category] || formData.category);
       formPayload.append('message', formData.message);
       formPayload.append('subject', `New Case Consultation Request - ${formData.name}`);
-      formPayload.append('from_name', 'SELVAS Forensic Medical Centre');
+      formPayload.append('from_name', 'Consult Medico-Legal');
 
       let success = false;
 
@@ -257,7 +257,7 @@ const ContactUs = () => {
                   </div>
                   <div>
                     <div className="font-bold text-white">Nationwide Online Services</div>
-                    <div className="text-slate-100 mt-0.5 font-semibold">Selvas Forensic Medical Centre, Online Case Consultation Available Across India</div>
+                    <div className="text-slate-100 mt-0.5 font-semibold">Consult Medico-Legal, Online Case Consultation Available Across India</div>
                   </div>
                 </div>
 
