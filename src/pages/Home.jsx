@@ -119,10 +119,12 @@ const Home = () => {
 
           {/* BRAND TITLE WITH FORENSIC ON SECOND LINE & SLIGHTLY SMALLER SIZE */}
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight font-heading leading-tight max-w-5xl mx-auto drop-shadow-[0_4px_12px_rgba(0,0,0,0.9)]">
-            CONSULT
+            <span className="text-white">CONSULT</span>
             <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-200 to-emerald-300 text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-wide">
-              MEDICO-LEGAL
+            <span className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-wide inline-flex items-center justify-center gap-1">
+              <span className="text-[#38bdf8]">MEDICO</span>
+              <span className="text-white/70">-</span>
+              <span className="text-[#ef4444]">LEGAL</span>
             </span>
           </h1>
 

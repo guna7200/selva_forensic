@@ -16,7 +16,11 @@ const Footer = () => {
               </div>
               <div>
                 <span className="font-heading text-xl font-black text-white tracking-wider block">CONSULT</span>
-                <span className="text-[10px] text-sky-300 font-extrabold tracking-widest uppercase block">MEDICO-LEGAL</span>
+                <span className="text-[10px] uppercase font-extrabold tracking-widest block">
+                  <span className="text-[#38bdf8]">MEDICO</span>
+                  <span className="text-white/60">-</span>
+                  <span className="text-[#ef4444]">LEGAL</span>
+                </span>
               </div>
             </div>
             <p className="text-xs text-sky-100 leading-relaxed font-medium">
