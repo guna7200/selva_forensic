@@ -48,10 +48,8 @@ const Navbar = () => {
               <div className="font-heading text-xl sm:text-2xl font-black tracking-wider text-white leading-tight">
                 CONSULT
               </div>
-              <div className="text-[11px] sm:text-xs uppercase font-extrabold tracking-widest flex items-center gap-0.5">
-                <span className="text-[#38bdf8]">MEDICO</span>
-                <span className="text-white/60">-</span>
-                <span className="text-[#ef4444]">LEGAL</span>
+              <div className="text-[11px] sm:text-xs uppercase font-extrabold tracking-widest">
+                <span className="text-[#38bdf8]">MEDICO</span><span className="text-[#ef4444]">LEGAL</span>
               </div>
               <div className="text-[9px] text-sky-100 font-semibold tracking-wide">
                 Online Case Consultation & Expert Opinion
