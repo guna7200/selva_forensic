@@ -24,14 +24,20 @@ const Navbar = () => {
       <div className="bg-gradient-to-r from-[#0c4a6e] via-[#0284c7] to-[#0369a1] text-white text-xs py-2 px-4 border-b border-[#38bdf8]/30 shadow-md">
         <div className="max-w-7xl mx-auto flex justify-end items-center">
           <div className="flex items-center gap-6 font-bold flex-wrap">
-            <a href="mailto:forensicselva@gmail.com" className="flex items-center gap-1.5 hover:text-sky-200 transition-colors">
+            <a href="mailto:consultmedicolegal@gmail.com" className="flex items-center gap-1.5 hover:text-sky-200 transition-colors">
               <Mail size={13} className="text-sky-300" />
-              <span>forensicselva@gmail.com</span>
+              <span>consultmedicolegal@gmail.com</span>
             </a>
-            <a href="tel:+918122526282" className="flex items-center gap-1.5 hover:text-sky-200 transition-colors">
-              <Phone size={13} className="text-sky-300" />
-              <span>+91 81225 26282</span>
-            </a>
+            <div className="flex items-center gap-3">
+              <a href="tel:+918122526282" className="flex items-center gap-1.5 hover:text-sky-200 transition-colors">
+                <Phone size={13} className="text-sky-300" />
+                <span>+91 81225 26282</span>
+              </a>
+              <span className="text-sky-300/60">/</span>
+              <a href="tel:+918489181000" className="hover:text-sky-200 transition-colors">
+                <span>+91 84891 81000</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -48,8 +54,9 @@ const Navbar = () => {
               <div className="font-heading text-xl sm:text-2xl font-black tracking-wider text-white leading-tight">
                 CONSULT
               </div>
-              <div className="text-[11px] sm:text-xs uppercase font-extrabold tracking-widest">
-                <span className="text-[#38bdf8]">MEDICO</span><span className="text-[#ef4444]">LEGAL</span>
+              <div className="text-[11px] sm:text-xs uppercase font-extrabold tracking-widest flex items-center gap-1.5">
+                <span className="text-[#38bdf8]">MEDICO</span>
+                <span className="text-[#ef4444]">LEGAL</span>
               </div>
               <div className="text-[9px] text-sky-100 font-semibold tracking-wide">
                 Online Case Consultation & Expert Opinion

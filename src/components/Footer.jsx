@@ -16,8 +16,9 @@ const Footer = () => {
               </div>
               <div>
                 <span className="font-heading text-xl font-black text-white tracking-wider block">CONSULT</span>
-                <span className="text-[10px] uppercase font-extrabold tracking-widest block">
-                  <span className="text-[#38bdf8]">MEDICO</span><span className="text-[#ef4444]">LEGAL</span>
+                <span className="text-[10px] uppercase font-extrabold tracking-widest flex items-center gap-1">
+                  <span className="text-[#38bdf8]">MEDICO</span>
+                  <span className="text-[#ef4444]">LEGAL</span>
                 </span>
               </div>
             </div>
@@ -85,11 +86,14 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-sky-400 shrink-0" />
-                <a href="mailto:forensicselva@gmail.com" className="hover:text-sky-300 transition-colors">forensicselva@gmail.com</a>
+                <a href="mailto:consultmedicolegal@gmail.com" className="hover:text-sky-300 transition-colors">consultmedicolegal@gmail.com</a>
               </li>
-              <li className="flex items-center gap-3">
-                <Phone size={16} className="text-sky-400 shrink-0" />
-                <a href="tel:+918122526282" className="hover:text-sky-300 transition-colors">+91 81225 26282</a>
+              <li className="flex items-start gap-3">
+                <Phone size={16} className="text-sky-400 shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-1">
+                  <a href="tel:+918122526282" className="hover:text-sky-300 transition-colors">+91 81225 26282</a>
+                  <a href="tel:+918489181000" className="hover:text-sky-300 transition-colors">+91 84891 81000</a>
+                </div>
               </li>
             </ul>
           </div>

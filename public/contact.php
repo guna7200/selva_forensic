@@ -29,7 +29,7 @@ if (empty($name) || empty($phone) || empty($message)) {
     exit();
 }
 
-$to = "forensicselva@gmail.com";
+$to = "consultmedicolegal@gmail.com";
 $subject = "New Case Consultation Request - " . $name . " [Consult Medico-Legal]";
 
 $email_body = "=================================================\n";

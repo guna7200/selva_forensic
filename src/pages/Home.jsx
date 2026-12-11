@@ -107,7 +107,7 @@ const Home = () => {
           {/* BADGE ABOVE LOGO AS REQUESTED */}
           <div className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#0c4a6e]/95 border-2 border-sky-300 text-sky-100 text-xs sm:text-sm font-black tracking-wider uppercase shadow-2xl backdrop-blur-md">
             <ShieldCheck size={18} className="text-sky-300" />
-            <span>Online Forensic Medical Consultation and Expert Opinion Across India</span>
+            <span>Online Medicolegal Consultation and Expert Opinion Across India</span>
           </div>
 
           {/* Prominent Circular Emblem Logo */}
@@ -121,13 +121,14 @@ const Home = () => {
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight font-heading leading-tight max-w-5xl mx-auto drop-shadow-[0_4px_12px_rgba(0,0,0,0.9)]">
             <span className="text-white">CONSULT</span>
             <br />
-            <span className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-wide inline-flex items-center justify-center">
-              <span className="text-[#38bdf8]">MEDICO</span><span className="text-[#ef4444]">LEGAL</span>
+            <span className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-wide inline-flex items-center justify-center gap-3">
+              <span className="text-[#38bdf8]">MEDICO</span>
+              <span className="text-[#ef4444]">LEGAL</span>
             </span>
           </h1>
 
           <p className="text-white text-base sm:text-lg md:text-xl max-w-3xl mx-auto leading-relaxed font-black drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] bg-[#082f49]/70 p-4 rounded-2xl border border-sky-300/30 backdrop-blur-sm">
-            Independent, Document based, Scientific reconstruction of medical evidence, post-mortem reviews, medical negligence screening, and medico-legal case consultations across India.
+            Independent, Document based, medicolegal consultation, medical negligence screening, Scientific reconstruction of medical evidence, postmortem reviews across India.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">

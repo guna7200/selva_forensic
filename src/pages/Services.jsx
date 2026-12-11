@@ -356,7 +356,7 @@ const Services = () => {
                 Lawyers Need Forensic Medical Expertise Before Trial in Criminal Cases
               </h3>
               <p className="text-base sm:text-lg leading-relaxed text-slate-100 font-medium">
-                An independent Forensic Doctor can effectively function as a <strong className="text-sky-300 font-extrabold uppercase">Technical Consultant to the Lawyer</strong>, helping to translate medical evidence into legally relevant evidence material.
+                An experienced Forensic Doctor can effectively function as a <strong className="text-sky-300 font-extrabold uppercase">MEDICOLEGAL Consultant to the Lawyer</strong>, helping to translate medical evidence into legally relevant evidence material.
               </p>
               
               <div className="pt-2 border-t border-[#0284c7]/30">
@@ -404,12 +404,6 @@ const Services = () => {
                     <span>{item}</span>
                   </div>
                 ))}
-                
-                {/* 10. Starred Key Feature Highlight Card */}
-                <div className="p-4 sm:p-5 rounded-xl bg-gradient-to-r from-amber-500/20 via-[#0284c7]/40 to-amber-500/20 border-2 border-amber-400/80 flex items-center gap-3 text-base sm:text-lg font-black text-amber-200 shadow-xl col-span-1 sm:col-span-2 lg:col-span-3 justify-center text-center">
-                  <Sparkles size={24} className="text-amber-300 shrink-0 animate-pulse" />
-                  <span>10. Courtroom Assistance</span>
-                </div>
               </div>
             </div>
           </div>
@@ -429,12 +423,13 @@ const Services = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              "1. Medical disputes",
+              "1. Medical Related disputes",
               "2. Independent medical opinions",
               "3. Workplace fatalities",
               "4. Serious workplace injuries",
               "5. Forensic Medical Consultation for Workplace Harassment",
-              "6. Employee death - Death Investigation"
+              "6. Employee death - Death Investigation",
+              "7. Guidance for conducting Confidential enquiry on sexual harassment complaints."
             ].map((item, idx) => (
               <div key={idx} className="p-4 sm:p-5 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-base sm:text-lg font-bold text-white shadow-md hover:border-sky-400 transition-all">
                 <CheckCircle2 size={20} className="text-sky-300 shrink-0" />

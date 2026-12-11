@@ -48,7 +48,7 @@ const AboutUs = () => {
                 <Target className="text-sky-300 shrink-0 mt-1" size={20} />
                 <div>
                   <h4 className="text-white text-sm font-bold font-heading">Our Mission</h4>
-                  <p className="text-slate-100 text-xs mt-1">To provide unbiased, evidence-based forensic opinions that withstand legal scrutiny.</p>
+                  <p className="text-slate-100 text-xs mt-1">To provide unbiased, evidence-based medicolegal opinions that stand legal scrutiny.</p>
                 </div>
               </div>
               <div className="p-4 rounded-xl bg-[#0c4a6e] border border-[#0284c7]/40 flex items-start gap-3 shadow-md">

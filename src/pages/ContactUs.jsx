@@ -80,10 +80,10 @@ const ContactUs = () => {
           message: ''
         });
       } else {
-        setErrorMsg('Submission could not be completed. Please contact us directly at +91 81225 26282 or forensicselva@gmail.com.');
+        setErrorMsg('Submission could not be completed. Please contact us directly at +91 81225 26282 / +91 84891 81000 or consultmedicolegal@gmail.com.');
       }
     } catch (err) {
-      setErrorMsg('Network error. Please call +91 81225 26282 or email forensicselva@gmail.com.');
+      setErrorMsg('Network error. Please call +91 81225 26282 / +91 84891 81000 or email consultmedicolegal@gmail.com.');
     } finally {
       setIsSubmitting(false);
     }
@@ -267,7 +267,10 @@ const ContactUs = () => {
                   </div>
                   <div>
                     <div className="font-bold text-white">Direct Contact Phone</div>
-                    <a href="tel:+918122526282" className="text-slate-100 hover:text-sky-300 transition-colors mt-0.5 font-semibold block">+91 81225 26282</a>
+                    <div className="flex flex-col gap-0.5 mt-0.5">
+                      <a href="tel:+918122526282" className="text-slate-100 hover:text-sky-300 transition-colors font-semibold block">+91 81225 26282</a>
+                      <a href="tel:+918489181000" className="text-slate-100 hover:text-sky-300 transition-colors font-semibold block">+91 84891 81000</a>
+                    </div>
                   </div>
                 </div>
 
@@ -277,7 +280,7 @@ const ContactUs = () => {
                   </div>
                   <div>
                     <div className="font-bold text-white">Direct Email Consultation</div>
-                    <a href="mailto:forensicselva@gmail.com" className="text-sky-300 hover:text-sky-200 transition-colors mt-0.5 font-bold block">forensicselva@gmail.com</a>
+                    <a href="mailto:consultmedicolegal@gmail.com" className="text-sky-300 hover:text-sky-200 transition-colors mt-0.5 font-bold block">consultmedicolegal@gmail.com</a>
                   </div>
                 </div>
 
@@ -291,13 +294,6 @@ const ContactUs = () => {
                   </div>
                 </div>
               </div>
-            </div>
-
-            <div className="p-6 rounded-2xl bg-gradient-to-br from-[#082f49] via-[#0284c7] to-[#0ea5e9] border border-sky-300/40 space-y-3 shadow-xl">
-              <h4 className="text-white font-bold text-sm font-heading">Urgent Trial or Exhumation Matter?</h4>
-              <p className="text-white text-xs leading-relaxed font-bold">
-                If your legal team requires immediate trial assistance or case-ordered autopsy rebuttal, mark your message as urgent or call us directly.
-              </p>
             </div>
 
           </div>
