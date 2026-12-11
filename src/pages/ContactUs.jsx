@@ -266,10 +266,30 @@ const ContactUs = () => {
                     <Phone size={18} />
                   </div>
                   <div>
-                    <div className="font-bold text-white">Direct Contact Phone</div>
-                    <div className="flex flex-col gap-0.5 mt-0.5">
-                      <a href="tel:+918122526282" className="text-slate-100 hover:text-sky-300 transition-colors font-semibold block">+91 81225 26282</a>
-                      <a href="tel:+918489181000" className="text-slate-100 hover:text-sky-300 transition-colors font-semibold block">+91 84891 81000</a>
+                    <div className="font-bold text-white">Direct Contact Phone & WhatsApp</div>
+                    <div className="flex flex-col gap-1.5 mt-1">
+                      <div className="flex items-center gap-2.5">
+                        <a href="tel:+918122526282" className="text-slate-100 hover:text-sky-300 transition-colors font-semibold">+91 81225 26282</a>
+                        <a
+                          href="https://wa.me/918122526282"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 hover:bg-emerald-500/30 transition-colors text-[11px] font-bold"
+                        >
+                          WhatsApp
+                        </a>
+                      </div>
+                      <div className="flex items-center gap-2.5">
+                        <a href="tel:+918489181000" className="text-slate-100 hover:text-sky-300 transition-colors font-semibold">+91 84891 81000</a>
+                        <a
+                          href="https://wa.me/918489181000"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 hover:bg-emerald-500/30 transition-colors text-[11px] font-bold"
+                        >
+                          WhatsApp
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>

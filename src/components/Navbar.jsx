@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Phone, Mail, ChevronDown, Menu, X } from 'lucide-react';
+import { Phone, Mail, ChevronDown, Menu, X, MessageCircle } from 'lucide-react';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -33,9 +33,27 @@ const Navbar = () => {
                 <Phone size={13} className="text-sky-300" />
                 <span>+91 81225 26282</span>
               </a>
+              <a
+                href="https://wa.me/918122526282"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="WhatsApp +91 81225 26282"
+                className="text-emerald-300 hover:text-emerald-200 transition-colors"
+              >
+                <MessageCircle size={13} />
+              </a>
               <span className="text-sky-300/60">/</span>
               <a href="tel:+918489181000" className="hover:text-sky-200 transition-colors">
                 <span>+91 84891 81000</span>
+              </a>
+              <a
+                href="https://wa.me/918489181000"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="WhatsApp +91 84891 81000"
+                className="text-emerald-300 hover:text-emerald-200 transition-colors"
+              >
+                <MessageCircle size={13} />
               </a>
             </div>
           </div>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Phone, Mail, MapPin, ArrowRight } from 'lucide-react';
+import { ShieldCheck, Phone, Mail, MapPin, ArrowRight, MessageCircle } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -90,9 +90,31 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-3">
                 <Phone size={16} className="text-sky-400 shrink-0 mt-0.5" />
-                <div className="flex flex-col gap-1">
-                  <a href="tel:+918122526282" className="hover:text-sky-300 transition-colors">+91 81225 26282</a>
-                  <a href="tel:+918489181000" className="hover:text-sky-300 transition-colors">+91 84891 81000</a>
+                <div className="flex flex-col gap-1.5">
+                  <div className="flex items-center gap-2">
+                    <a href="tel:+918122526282" className="hover:text-sky-300 transition-colors">+91 81225 26282</a>
+                    <a
+                      href="https://wa.me/918122526282"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="WhatsApp +91 81225 26282"
+                      className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 transition-colors text-[11px] font-bold"
+                    >
+                      <MessageCircle size={13} /> WhatsApp
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <a href="tel:+918489181000" className="hover:text-sky-300 transition-colors">+91 84891 81000</a>
+                    <a
+                      href="https://wa.me/918489181000"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="WhatsApp +91 84891 81000"
+                      className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 transition-colors text-[11px] font-bold"
+                    >
+                      <MessageCircle size={13} /> WhatsApp
+                    </a>
+                  </div>
                 </div>
               </li>
             </ul>
