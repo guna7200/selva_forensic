@@ -27,12 +27,12 @@ const Services = () => {
   };
 
   const categories = [
-    { id: 'hospitals', title: 'Hospitals & Doctors', icon: Hospital, badge: 'Category I' },
-    { id: 'death-review', title: 'Independent Forensic Death Review & Reconstruction Based on Documents', icon: User, badge: 'Category II' },
-    { id: 'insurance', title: 'Services to Insurance Companies', icon: Shield, badge: 'Category III' },
-    { id: 'lab-reports', title: 'Medical & Forensic Lab Reports Review', icon: Activity, badge: 'Category IV' },
-    { id: 'lawyers', title: 'Services to Lawyers', icon: Gavel, badge: 'Category V' },
-    { id: 'corporates', title: 'Services to Corporates', icon: Building, badge: 'Category VI' },
+    { id: 'hospitals', title: 'Doctors & Hospitals', icon: Hospital, badge: 'Category I' },
+    { id: 'lawyers', title: 'Lawyers', icon: Gavel, badge: 'Category II' },
+    { id: 'insurance', title: 'Insurance Companies', icon: Shield, badge: 'Category III' },
+    { id: 'death-review', title: 'Medicolegal Death Review', icon: User, badge: 'Category IV' },
+    { id: 'lab-reports', title: 'Medical & Forensic Lab Reports Review & Opinion', icon: Activity, badge: 'Category V' },
+    { id: 'corporates', title: 'Corporates', icon: Building, badge: 'Category VI' },
   ];
 
   return (
@@ -102,7 +102,7 @@ const Services = () => {
                     Consultation & Opinion Based on Documents
                   </span>
                 </div>
-                <h2 className="text-3xl sm:text-4xl font-black text-white font-heading">Hospitals & Doctors</h2>
+                <h2 className="text-3xl sm:text-4xl font-black text-white font-heading">Doctors & Hospitals</h2>
               </div>
             </div>
             <Link to="/contact" className="px-6 py-3 rounded-xl bg-gradient-to-r from-[#0284c7] to-[#0ea5e9] text-white font-extrabold text-sm shadow-lg">
@@ -112,25 +112,27 @@ const Services = () => {
 
           {/* Document Review Callout Banner */}
           <div className="p-4 rounded-xl bg-[#082f49] border-2 border-rose-400/60 flex items-center justify-center text-center shadow-md">
-            <span className="text-rose-300 sm:text-base font-black tracking-wider uppercase">
-              ONLY DOCUMENT REVIEW & EXPERT OPINION
+            <span className="text-rose-300 text-sm sm:text-base font-black tracking-wider uppercase">
+              ONLINE MEDICOLEGAL CONSULTATION, GUIDANCE & SUPPORT FOR DOCTORS, HOSPITALS & HEALTH CARE PROFESSIONALS
             </span>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              "1. Road Traffic Accidents",
-              "2. Suspected Poisoning/Drugs",
-              "3. Sexual Assault",
-              "4. Assault with Disputed history",
-              "5. Child Abuse",
-              "6. Alleged medical negligence",
-              "7. Custodial injury/Death",
-              "8. Death after alleged poisoning",
-              "9. Death after hospital admission following trauma",
-              "10. Sudden / unexplained deaths",
-              "11. Brought dead patients",
-              "12. Domestic / Industrial Accidents"
+              "All Accidents - Road Traffic Accidents, Industrial Accidents, Domestic Accidents",
+              "All cases of Injuries",
+              "Poisoning - Reported/suspected",
+              "Alcohol Intoxication",
+              "Drug Abuse",
+              "Sexual assault reported/suspected",
+              "Criminal Abortion",
+              "Cases referred by police & court",
+              "Unconscious patient with suspected foul play",
+              "Self-inflicted injuries",
+              "Attempted Suicide",
+              "Child abuse / Sexual abuse",
+              "Brought dead with improper history",
+              "Sudden death during treatment"
             ].map((item, idx) => (
               <div key={idx} className="p-4 sm:p-5 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-base sm:text-lg font-bold text-white shadow-md hover:border-sky-400 transition-all">
                 <CheckCircle2 size={20} className="text-sky-300 shrink-0" />
@@ -139,13 +141,18 @@ const Services = () => {
             ))}
           </div>
 
-          {/* Prominent Retainer Package Callout Banner */}
-          <div className="p-5 sm:p-7 rounded-2xl bg-gradient-to-r from-amber-500/20 via-[#0284c7]/30 to-amber-500/20 border-2 border-amber-400/80 shadow-2xl flex items-center justify-center gap-3 text-center">
-            <Sparkles className="text-amber-300 shrink-0" size={28} />
-            <h3 className="text-amber-200 font-black text-lg sm:text-2xl tracking-wide uppercase drop-shadow">
-              RETAINER PACKAGES ARE AVAILABLE FOR BIG CORPORATE HOSPITALS
+          {/* Consultation by Appointment WhatsApp Callout */}
+          <a
+            href="https://wa.me/918122526282"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-5 sm:p-7 rounded-2xl bg-gradient-to-r from-emerald-500/20 via-[#0284c7]/30 to-emerald-500/20 border-2 border-emerald-400/80 shadow-2xl flex flex-col sm:flex-row items-center justify-center gap-3 text-center hover:border-emerald-300 transition-all"
+          >
+            <Sparkles className="text-emerald-300 shrink-0" size={28} />
+            <h3 className="text-emerald-200 font-black text-lg sm:text-2xl tracking-wide uppercase drop-shadow">
+              CONSULTATION BY APPOINTMENT • WHATSAPP: 8122526282
             </h3>
-          </div>
+          </a>
         </div>
 
         {/* II - Independent Forensic Death Review and Reconstruction */}
@@ -426,10 +433,7 @@ const Services = () => {
               "1. Medical Related disputes",
               "2. Independent medical opinions",
               "3. Workplace fatalities",
-              "4. Serious workplace injuries",
-              "5. Forensic Medical Consultation for Workplace Harassment",
-              "6. Employee death - Death Investigation",
-              "7. Guidance for conducting Confidential enquiry on sexual harassment complaints."
+              "4. Serious workplace injuries"
             ].map((item, idx) => (
               <div key={idx} className="p-4 sm:p-5 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-base sm:text-lg font-bold text-white shadow-md hover:border-sky-400 transition-all">
                 <CheckCircle2 size={20} className="text-sky-300 shrink-0" />
