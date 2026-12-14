@@ -64,7 +64,7 @@ const Services = () => {
       </section>
 
       {/* Category Navigation Tabs */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 sticky top-20 z-30 bg-[#082f49]/95 backdrop-blur-md py-3 rounded-2xl border-2 border-[#0284c7] shadow-2xl">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 sticky top-32 z-30 bg-[#082f49]/95 backdrop-blur-md py-3 rounded-2xl border-2 border-[#0284c7] shadow-2xl">
         <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
           {categories.map((cat) => {
             const IconComp = cat.icon;
