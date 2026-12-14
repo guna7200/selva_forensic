@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { 
   Users, Shield, Gavel, User, Hospital, Building, CheckCircle2, 
@@ -155,70 +155,76 @@ const Services = () => {
           </a>
         </div>
 
-        {/* II - Independent Forensic Death Review and Reconstruction */}
-        <div id="death-review" className="scroll-mt-40 p-8 sm:p-12 rounded-3xl bg-[#0c4a6e]/90 border-2 border-[#0284c7]/40 space-y-8 shadow-xl">
+        {/* II - Services to Lawyers */}
+        <div id="lawyers" className="scroll-mt-40 p-8 sm:p-12 rounded-3xl bg-[#0c4a6e]/90 border-2 border-[#0284c7]/40 space-y-8 shadow-xl">
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-[#0284c7]/30 pb-6">
             <div className="flex items-center gap-3">
               <div className="w-12 h-12 rounded-xl bg-[#0284c7] border border-sky-300/40 flex items-center justify-center text-white shrink-0">
-                <User size={26} />
+                <Gavel size={26} />
               </div>
               <div>
                 <span className="text-sm font-black text-sky-300 uppercase tracking-widest">Category II</span>
-                <h2 className="text-3xl sm:text-4xl font-black text-white font-heading">
-                  Independent Forensic Death Review and Reconstruction Based on Documents
-                </h2>
+                <h2 className="text-3xl sm:text-4xl font-black text-white font-heading">Services to Lawyers</h2>
               </div>
             </div>
-            <Link to="/contact" className="px-6 py-3 rounded-xl bg-gradient-to-r from-[#0284c7] to-[#0ea5e9] text-white font-extrabold text-sm shadow-lg">
-              Consult for Death Review
-            </Link>
+            <span className="text-sm text-sky-100 font-bold">Criminal, Writ, Human Rights & Insurance Lawyers</span>
           </div>
 
-          {/* Role Clarification Callout */}
-          <div className="p-4 sm:p-5 rounded-2xl bg-[#082f49]/80 border-2 border-sky-400/40 grid grid-cols-1 md:grid-cols-2 gap-4 text-slate-100 text-base font-semibold">
-            <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30">
-              <span className="text-sky-300 font-bold block text-lg mb-1">Police :-</span>
-              Investigate the Death
-            </div>
-            <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30">
-              <span className="text-sky-300 font-bold block text-lg mb-1">Forensic Doctor :-</span>
-              Interpret the Medical Evidence
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {[
-                "1. Postmortem Review",
-                "2. Injury Reconstruction",
-                "3. Toxicology & other Report interpretation",
-                "4. Cause of death Review",
-                "5. Clinical - Autopsy correlation",
-                "6. Crime Scene - Autopsy Correlation",
-                "7. Postmortem interval Assessment",
-                "8. Identification consultation",
-                "9. Complex / cold case medical review",
-                "10. Independent expert opinion"
-              ].map((item, idx) => (
-                <div key={idx} className="p-4 sm:p-5 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-base sm:text-lg font-bold text-white shadow-md hover:border-sky-400 transition-all">
-                  <CheckCircle2 size={20} className="text-sky-300 shrink-0" />
-                  <span>{item}</span>
+          <div className="space-y-6">
+            {/* Callout Header Card */}
+            <div className="p-6 rounded-2xl bg-[#082f49]/90 border-2 border-sky-400/40 space-y-4 text-slate-100 shadow-lg">
+              <h3 className="text-xl sm:text-2xl font-black text-sky-300 font-heading">
+                Lawyers Need Forensic Medical Expertise Before Trial in Criminal Cases
+              </h3>
+              <p className="text-base sm:text-lg leading-relaxed text-slate-100 font-medium">
+                An experienced Forensic Doctor can effectively function as a <strong className="text-sky-300 font-extrabold uppercase">MEDICOLEGAL Consultant to the Lawyer</strong>, helping to translate medical evidence into legally relevant evidence material.
+              </p>
+              
+              <div className="pt-2 border-t border-[#0284c7]/30">
+                <p className="text-base font-bold text-sky-200 mb-3">He will help you to understand:</p>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                  <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30 flex items-start gap-2 text-sm sm:text-base font-semibold text-white">
+                    <span className="text-sky-300 text-lg font-bold">➔</span>
+                    <span>What the medical evidence proves</span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30 flex items-start gap-2 text-sm sm:text-base font-semibold text-white">
+                    <span className="text-sky-300 text-lg font-bold">➔</span>
+                    <span>What it merely suggests</span>
+                  </div>
+                  <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30 flex items-start gap-2 text-sm sm:text-base font-semibold text-white">
+                    <span className="text-sky-300 text-lg font-bold">➔</span>
+                    <span>What it cannot establish</span>
+                  </div>
                 </div>
-              ))}
+              </div>
+
+              <div className="pt-3 border-t border-[#0284c7]/30 text-base sm:text-lg font-semibold text-sky-100">
+                He can go through medical records meticulously and prepare a list of questions for <strong className="text-sky-300 font-extrabold underline decoration-sky-400 underline-offset-4 uppercase">effective cross-examination</strong>.
+              </div>
             </div>
 
-            {/* Category Image Feature Card */}
-            <div className="lg:col-span-4 rounded-3xl overflow-hidden border-2 border-[#0284c7]/50 shadow-2xl relative h-80 lg:h-full min-h-[300px]">
-              <img 
-                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" 
-                alt="Independent Autopsy & Post-Mortem Peer Review" 
-                className="w-full h-full object-cover" 
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#082f49] via-transparent to-transparent flex items-end p-6">
-                <div className="bg-[#082f49]/80 p-4 rounded-xl border border-sky-300/30 backdrop-blur-sm">
-                  <h4 className="text-white font-black text-sm font-heading">Scientific Death Reconstruction</h4>
-                  <p className="text-sky-200 text-xs font-semibold mt-1">In-depth objective evaluation of Crime scene, clinical and Postmortem documents.</p>
-                </div>
+            {/* List Header & Grid */}
+            <div className="pt-4 space-y-4">
+              <h3 className="text-xl sm:text-2xl font-black text-white font-heading">
+                Where Lawyers Need the Services of a Forensic Medical Expert
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {[
+                  "1. Homicide (Murder) cases",
+                  "2. Suspicious death cases",
+                  "3. Sexual offence cases",
+                  "4. Road Traffic & workplace Accidents",
+                  "5. Medical Negligence cases",
+                  "6. Insurance & compensation cases",
+                  "7. Child abuse cases",
+                  "8. Poisoning & intoxication cases",
+                  "9. Custodial death & Torture cases",
+                ].map((item, idx) => (
+                  <div key={idx} className="p-4 sm:p-5 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-base sm:text-lg font-bold text-white shadow-md hover:border-sky-400 transition-all">
+                    <CheckCircle2 size={20} className="text-sky-300 shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -289,7 +295,76 @@ const Services = () => {
           </div>
         </div>
 
-        {/* IV - Medical & Forensic Lab Reports Review */}
+        {/* IV - Independent Forensic Death Review and Reconstruction */}
+        <div id="death-review" className="scroll-mt-40 p-8 sm:p-12 rounded-3xl bg-[#0c4a6e]/90 border-2 border-[#0284c7]/40 space-y-8 shadow-xl">
+          <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-[#0284c7]/30 pb-6">
+            <div className="flex items-center gap-3">
+              <div className="w-12 h-12 rounded-xl bg-[#0284c7] border border-sky-300/40 flex items-center justify-center text-white shrink-0">
+                <User size={26} />
+              </div>
+              <div>
+                <span className="text-sm font-black text-sky-300 uppercase tracking-widest">Category IV</span>
+                <h2 className="text-3xl sm:text-4xl font-black text-white font-heading">
+                  Independent Forensic Death Review and Reconstruction Based on Documents
+                </h2>
+              </div>
+            </div>
+            <Link to="/contact" className="px-6 py-3 rounded-xl bg-gradient-to-r from-[#0284c7] to-[#0ea5e9] text-white font-extrabold text-sm shadow-lg">
+              Consult for Death Review
+            </Link>
+          </div>
+
+          {/* Role Clarification Callout */}
+          <div className="p-4 sm:p-5 rounded-2xl bg-[#082f49]/80 border-2 border-sky-400/40 grid grid-cols-1 md:grid-cols-2 gap-4 text-slate-100 text-base font-semibold">
+            <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30">
+              <span className="text-sky-300 font-bold block text-lg mb-1">Police :-</span>
+              Investigate the Death
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30">
+              <span className="text-sky-300 font-bold block text-lg mb-1">Forensic Doctor :-</span>
+              Interpret the Medical Evidence
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                "1. Postmortem Review",
+                "2. Injury Reconstruction",
+                "3. Toxicology & other Report interpretation",
+                "4. Cause of death Review",
+                "5. Clinical - Autopsy correlation",
+                "6. Crime Scene - Autopsy Correlation",
+                "7. Postmortem interval Assessment",
+                "8. Identification consultation",
+                "9. Complex / cold case medical review",
+                "10. Independent expert opinion"
+              ].map((item, idx) => (
+                <div key={idx} className="p-4 sm:p-5 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-base sm:text-lg font-bold text-white shadow-md hover:border-sky-400 transition-all">
+                  <CheckCircle2 size={20} className="text-sky-300 shrink-0" />
+                  <span>{item}</span>
+                </div>
+              ))}
+            </div>
+
+            {/* Category Image Feature Card */}
+            <div className="lg:col-span-4 rounded-3xl overflow-hidden border-2 border-[#0284c7]/50 shadow-2xl relative h-80 lg:h-full min-h-[300px]">
+              <img 
+                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" 
+                alt="Independent Autopsy & Post-Mortem Peer Review" 
+                className="w-full h-full object-cover" 
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#082f49] via-transparent to-transparent flex items-end p-6">
+                <div className="bg-[#082f49]/80 p-4 rounded-xl border border-sky-300/30 backdrop-blur-sm">
+                  <h4 className="text-white font-black text-sm font-heading">Scientific Death Reconstruction</h4>
+                  <p className="text-sky-200 text-xs font-semibold mt-1">In-depth objective evaluation of Crime scene, clinical and Postmortem documents.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* V - Medical & Forensic Lab Reports Review */}
         <div id="lab-reports" className="scroll-mt-40 p-8 sm:p-12 rounded-3xl bg-[#0c4a6e]/90 border-2 border-[#0284c7]/40 space-y-8 shadow-xl">
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-[#0284c7]/30 pb-6">
             <div className="flex items-center gap-3">
@@ -297,7 +372,7 @@ const Services = () => {
                 <Activity size={26} />
               </div>
               <div>
-                <span className="text-sm font-black text-sky-300 uppercase tracking-widest">Category IV</span>
+                <span className="text-sm font-black text-sky-300 uppercase tracking-widest">Category V</span>
                 <h2 className="text-3xl sm:text-4xl font-black text-white font-heading">Medical & Forensic Lab Reports Review</h2>
               </div>
             </div>
@@ -341,81 +416,6 @@ const Services = () => {
           </div>
         </div>
 
-        {/* V - Services to Lawyers */}
-        <div id="lawyers" className="scroll-mt-40 p-8 sm:p-12 rounded-3xl bg-[#0c4a6e]/90 border-2 border-[#0284c7]/40 space-y-8 shadow-xl">
-          <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-[#0284c7]/30 pb-6">
-            <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-xl bg-[#0284c7] border border-sky-300/40 flex items-center justify-center text-white shrink-0">
-                <Gavel size={26} />
-              </div>
-              <div>
-                <span className="text-sm font-black text-sky-300 uppercase tracking-widest">Category V</span>
-                <h2 className="text-3xl sm:text-4xl font-black text-white font-heading">Services to Lawyers</h2>
-              </div>
-            </div>
-            <span className="text-sm text-sky-100 font-bold">Criminal, Writ, Human Rights & Insurance Lawyers</span>
-          </div>
-
-          <div className="space-y-6">
-            {/* Callout Header Card */}
-            <div className="p-6 rounded-2xl bg-[#082f49]/90 border-2 border-sky-400/40 space-y-4 text-slate-100 shadow-lg">
-              <h3 className="text-xl sm:text-2xl font-black text-sky-300 font-heading">
-                Lawyers Need Forensic Medical Expertise Before Trial in Criminal Cases
-              </h3>
-              <p className="text-base sm:text-lg leading-relaxed text-slate-100 font-medium">
-                An experienced Forensic Doctor can effectively function as a <strong className="text-sky-300 font-extrabold uppercase">MEDICOLEGAL Consultant to the Lawyer</strong>, helping to translate medical evidence into legally relevant evidence material.
-              </p>
-              
-              <div className="pt-2 border-t border-[#0284c7]/30">
-                <p className="text-base font-bold text-sky-200 mb-3">He will help you to understand:</p>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-                  <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30 flex items-start gap-2 text-sm sm:text-base font-semibold text-white">
-                    <span className="text-sky-300 text-lg font-bold">➔</span>
-                    <span>What the medical evidence proves</span>
-                  </div>
-                  <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30 flex items-start gap-2 text-sm sm:text-base font-semibold text-white">
-                    <span className="text-sky-300 text-lg font-bold">➔</span>
-                    <span>What it merely suggests</span>
-                  </div>
-                  <div className="p-3.5 rounded-xl bg-[#0c4a6e] border border-sky-300/30 flex items-start gap-2 text-sm sm:text-base font-semibold text-white">
-                    <span className="text-sky-300 text-lg font-bold">➔</span>
-                    <span>What it cannot establish</span>
-                  </div>
-                </div>
-              </div>
-
-              <div className="pt-3 border-t border-[#0284c7]/30 text-base sm:text-lg font-semibold text-sky-100">
-                He can go through medical records meticulously and prepare a list of questions for <strong className="text-sky-300 font-extrabold underline decoration-sky-400 underline-offset-4 uppercase">effective cross-examination</strong>.
-              </div>
-            </div>
-
-            {/* List Header & Grid */}
-            <div className="pt-4 space-y-4">
-              <h3 className="text-xl sm:text-2xl font-black text-white font-heading">
-                Where Lawyers Need the Services of a Forensic Medical Expert
-              </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                {[
-                  "1. Homicide (Murder) cases",
-                  "2. Suspicious death cases",
-                  "3. Sexual offence cases",
-                  "4. Road Traffic & workplace Accidents",
-                  "5. Medical Negligence cases",
-                  "6. Insurance & compensation cases",
-                  "7. Child abuse cases",
-                  "8. Poisoning & intoxication cases",
-                  "9. Custodial death & Torture cases",
-                ].map((item, idx) => (
-                  <div key={idx} className="p-4 sm:p-5 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-base sm:text-lg font-bold text-white shadow-md hover:border-sky-400 transition-all">
-                    <CheckCircle2 size={20} className="text-sky-300 shrink-0" />
-                    <span>{item}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-
         {/* VI - Services to Corporates */}
         <div id="corporates" className="scroll-mt-40 p-8 sm:p-12 rounded-3xl bg-[#0c4a6e]/90 border-2 border-[#0284c7]/40 space-y-8 shadow-xl">
           <div className="border-b border-[#0284c7]/30 pb-6 flex items-center gap-3">
@@ -433,7 +433,9 @@ const Services = () => {
               "1. Medical Related disputes",
               "2. Independent medical opinions",
               "3. Workplace fatalities",
-              "4. Serious workplace injuries"
+              "4. Serious workplace injuries",
+              "5. Forensic medical consultation for workplace harassment",
+              "6. Guidance for conducting confidential enquiry on sexual harassment complaint"
             ].map((item, idx) => (
               <div key={idx} className="p-4 sm:p-5 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-base sm:text-lg font-bold text-white shadow-md hover:border-sky-400 transition-all">
                 <CheckCircle2 size={20} className="text-sky-300 shrink-0" />
