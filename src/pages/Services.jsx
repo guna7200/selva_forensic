@@ -50,7 +50,7 @@ const Services = () => {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#082f49]/95 border-2 border-sky-300 text-sky-200 text-sm font-black uppercase tracking-wider shadow-2xl">
-            Specialized Forensic & Medico-Legal Solutions
+            Specialized Forensic & Medico Legal Solutions
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white font-heading drop-shadow-[0_4px_12px_rgba(0,0,0,0.9)]">
             Comprehensive Services Offered

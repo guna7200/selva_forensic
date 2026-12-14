@@ -36,7 +36,7 @@ const ContactUs = () => {
       formPayload.append('category', categoryLabels[formData.category] || formData.category);
       formPayload.append('message', formData.message);
       formPayload.append('subject', `New Case Consultation Request - ${formData.name}`);
-      formPayload.append('from_name', 'Consult Medico-Legal');
+      formPayload.append('from_name', 'Consult Medico Legal');
 
       let success = false;
 
@@ -110,7 +110,7 @@ const ContactUs = () => {
             Contact & Online Case Consultation
           </h1>
           <p className="text-white text-sm sm:text-base max-w-2xl mx-auto leading-relaxed font-extrabold drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] bg-[#082f49]/70 p-4 rounded-2xl border border-sky-300/30">
-            Reach out for nationwide online medico-legal consultations, post-mortem reviews, or case strategy briefings.
+            Reach out for nationwide online medico legal consultations, post-mortem reviews, or case strategy briefings.
           </p>
         </div>
       </section>
@@ -257,7 +257,7 @@ const ContactUs = () => {
                   </div>
                   <div>
                     <div className="font-bold text-white">Nationwide Online Services</div>
-                    <div className="text-slate-100 mt-0.5 font-semibold">Consult Medico-Legal, Online Case Consultation Available Across India</div>
+                    <div className="text-slate-100 mt-0.5 font-semibold">Consult Medico Legal, Online Case Consultation Available Across India</div>
                   </div>
                 </div>
 

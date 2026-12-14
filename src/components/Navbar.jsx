@@ -66,7 +66,7 @@ const Navbar = () => {
           {/* Logo with Increased Size */}
           <Link to="/" className="flex items-center gap-4 group py-2">
             <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white p-1 border-2 border-[#0284c7] shadow-lg shadow-[#0ea5e9]/30 group-hover:scale-105 transition-transform duration-300 shrink-0 flex items-center justify-center">
-              <img src="/logo.jpg" alt="Consult Medico-Legal Logo" className="w-full h-full object-contain rounded-full" />
+              <img src="/logo.jpg" alt="Consult Medico Legal Logo" className="w-full h-full object-contain rounded-full" />
             </div>
             <div>
               <div className="font-heading text-xl sm:text-2xl font-black tracking-wider text-white leading-tight">

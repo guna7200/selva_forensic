@@ -10,15 +10,15 @@ const Home = () => {
   const coreServices = [
     {
       num: "01",
-      title: "Consultation on Medico-Legal Matters",
-      desc: "Expert guidance across all complex medico-legal situations, injury analysis, and medico-legal documentation.",
+      title: "Consultation on Medico Legal Matters",
+      desc: "Expert guidance across all complex medico legal situations, injury analysis, and medico legal documentation.",
       icon: Scale,
       img: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80"
     },
     {
       num: "02",
       title: "Expert Opinion / Second Opinion",
-      desc: "Independent, objective second opinion on all critical medico-legal issues and medical reports.",
+      desc: "Independent, objective second opinion on all critical medico legal issues and medical reports.",
       icon: ShieldCheck,
       img: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80"
     },
@@ -113,7 +113,7 @@ const Home = () => {
           {/* Prominent Circular Emblem Logo */}
           <div className="flex justify-center my-2">
             <div className="w-44 h-44 sm:w-52 sm:h-52 rounded-full bg-white p-3 border-4 border-[#0284c7] shadow-2xl shadow-black/80 transform hover:scale-105 transition-transform duration-300 flex items-center justify-center">
-              <img src="/logo.jpg" alt="Consult Medico-Legal Logo" className="w-full h-full object-contain rounded-full" />
+              <img src="/logo.jpg" alt="Consult Medico Legal Logo" className="w-full h-full object-contain rounded-full" />
             </div>
           </div>
 
@@ -182,7 +182,7 @@ const Home = () => {
             Who We Serve Across India
           </h2>
           <p className="text-slate-100 text-sm sm:text-base max-w-2xl mx-auto font-medium">
-            Objective, scientific medico-legal consulting tailored to the specific evidentiary needs of each stakeholder group.
+            Objective, scientific medico legal consulting tailored to the specific evidentiary needs of each stakeholder group.
           </p>
         </div>
 
@@ -228,7 +228,7 @@ const Home = () => {
             10 Practice Areas
           </div>
           <h2 className="text-3xl sm:text-5xl font-black text-white font-heading">
-            Our Medico-Legal Services
+            Our Medico Legal Services
           </h2>
           <p className="text-slate-100 text-sm sm:text-base max-w-2xl mx-auto font-medium">
             Comprehensive expert opinion, report review, and trial assistance.

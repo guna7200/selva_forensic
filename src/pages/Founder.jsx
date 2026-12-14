@@ -25,7 +25,7 @@ const Founder = () => {
             DR. R. SELVAKUMAR, M.D.
           </h1>
           <p className="text-sky-300 text-lg sm:text-2xl max-w-3xl mx-auto leading-relaxed font-black drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] bg-[#082f49]/80 p-3 rounded-2xl border border-sky-300/30">
-            Senior professor of Forensic Medicine & Medico-Legal Expert
+            Senior professor of Forensic Medicine & Medico Legal Expert
           </p>
         </div>
       </section>
@@ -44,7 +44,7 @@ const Founder = () => {
               <div>
                 <h3 className="text-2xl font-black text-white">DR. R. SELVAKUMAR</h3>
                 <p className="text-sm font-bold text-sky-300">M.B.B.S., M.D. (Forensic Medicine)</p>
-                <p className="text-xs text-slate-300 font-semibold mt-1">30+ Years Medico-Legal Practice</p>
+                <p className="text-xs text-slate-300 font-semibold mt-1">30+ Years Medico Legal Practice</p>
               </div>
             </div>
 
@@ -57,7 +57,7 @@ const Founder = () => {
               </div>
 
               <p className="text-slate-100 text-base sm:text-lg leading-relaxed font-medium">
-                Dr. Selvakumar’s professional career brings together <strong>forensic medicine, forensic science, criminal investigation and the judicial process</strong>, providing an experienced and independent perspective in complex medico-legal matters.
+                Dr. Selvakumar’s professional career brings together <strong>forensic medicine, forensic science, criminal investigation and the judicial process</strong>, providing an experienced and independent perspective in complex medico legal matters.
               </p>
             </div>
 
@@ -172,13 +172,13 @@ const Founder = () => {
           </p>
         </div>
 
-        {/* Medico-Legal Experience & Case Track Record */}
+        {/* Medico Legal Experience & Case Track Record */}
         <div className="p-8 sm:p-12 rounded-3xl bg-[#0c4a6e]/90 border-2 border-[#0284c7]/40 space-y-8 shadow-xl">
           <div className="flex items-center gap-3 border-b border-[#0284c7]/30 pb-4">
             <div className="w-12 h-12 rounded-xl bg-[#0284c7] border border-sky-300/40 flex items-center justify-center text-white shrink-0">
               <Scale size={26} />
             </div>
-            <h2 className="text-3xl font-black text-white font-heading">Medico-Legal Experience</h2>
+            <h2 className="text-3xl font-black text-white font-heading">Medico Legal Experience</h2>
           </div>
 
           <div className="space-y-6 text-slate-100 text-base sm:text-lg leading-relaxed font-medium">
@@ -218,7 +218,7 @@ const Founder = () => {
           </div>
         </div>
 
-        {/* Sexual-Assault Medico-Legal Expertise */}
+        {/* Sexual-Assault Medico Legal Expertise */}
         <div className="p-8 sm:p-10 rounded-3xl bg-[#0c4a6e]/90 border-2 border-[#0284c7]/40 space-y-4 shadow-xl">
           <div className="flex items-center gap-3 border-b border-[#0284c7]/30 pb-4">
             <div className="w-12 h-12 rounded-xl bg-[#0284c7] border border-sky-300/40 flex items-center justify-center text-white shrink-0">
@@ -269,13 +269,13 @@ const Founder = () => {
             </div>
             <div>
               <h2 className="text-3xl font-black text-white font-heading">Expert Consultation Areas</h2>
-              <p className="text-sky-300 text-sm font-semibold">Specialized domains of medico-legal analysis</p>
+              <p className="text-sky-300 text-sm font-semibold">Specialized domains of medico legal analysis</p>
             </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              "medico-legal cases review",
+              "medico legal cases review",
               "Forensic examination and interpretation of death and injuries",
               "Post-mortem examination and review",              
               "Sexual-assault cases",
@@ -284,7 +284,7 @@ const Founder = () => {
               "Court testimony and litigation support",
               "Age estimation",
               "Forensic evidence interpretation",
-              "Professional training and medico-legal education"
+              "Professional training and medico legal education"
             ].map((item, idx) => (
               <div key={idx} className="p-4 rounded-xl bg-[#082f49]/60 border border-[#0284c7]/30 flex items-center gap-3 text-sm sm:text-base font-bold text-white shadow-md hover:border-sky-400 transition-all">
                 <CheckCircle2 size={18} className="text-sky-300 shrink-0" />
@@ -297,7 +297,7 @@ const Founder = () => {
         {/* Bottom CTA Banner */}
         <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-r from-[#0284c7] via-[#0369a1] to-[#082f49] border-2 border-sky-300/40 text-center space-y-6 shadow-2xl">
           <h3 className="text-2xl sm:text-3xl font-black text-white font-heading">
-            Need Expert Medico-Legal Opinion or Case Review?
+            Need Expert Medico Legal Opinion or Case Review?
           </h3>
           <p className="text-sky-100 text-sm sm:text-base max-w-2xl mx-auto font-medium">
             Consult directly with Dr. R. Selvakumar for confidential online case evaluations, expert witness support, and post-mortem report reviews across India.
