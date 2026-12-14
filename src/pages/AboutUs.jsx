@@ -24,7 +24,7 @@ const AboutUs = () => {
             Pioneering Medico-Legal & Forensic Excellence
           </h1>
           <p className="text-white text-base sm:text-lg max-w-3xl mx-auto leading-relaxed font-extrabold drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] bg-[#082f49]/70 p-4 rounded-2xl border border-sky-300/30">
-            Delivering nation-wide online confidential consultations, independent medical evidence reconstruction, and expert opinion across complex legal and medico-legal.
+            Delivering nation-wide online confidential consultations and expert opinion across complex medico-legal cases.
           </p>
         </div>
       </section>

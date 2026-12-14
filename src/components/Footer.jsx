@@ -67,11 +67,11 @@ const Footer = () => {
           <div>
             <h4 className="text-white font-bold text-base mb-4 font-heading tracking-wide border-b border-[#0ea5e9]/30 pb-2">Client Services</h4>
             <ul className="space-y-2 text-xs font-medium">
-              <li><Link to="/services/death-review" className="hover:text-sky-300 transition-colors">• Independent Death Review</Link></li>
-              <li><Link to="/services/insurance" className="hover:text-sky-300 transition-colors">• Insurance Claims Investigation</Link></li>
-              <li><Link to="/services/lab-reports" className="hover:text-sky-300 transition-colors">• Medical & Forensic Lab Reports</Link></li>
-              <li><Link to="/services/hospitals" className="hover:text-sky-300 transition-colors">• Hospitals & MLC Assistance</Link></li>
+              <li><Link to="/services/hospitals" className="hover:text-sky-300 transition-colors">• Doctors & Hospitals</Link></li>
               <li><Link to="/services/lawyers" className="hover:text-sky-300 transition-colors">• Services to Lawyers</Link></li>
+              <li><Link to="/services/insurance" className="hover:text-sky-300 transition-colors">• Insurance Claims Investigation</Link></li>
+              <li><Link to="/services/death-review" className="hover:text-sky-300 transition-colors">• Independent Death Review</Link></li>
+              <li><Link to="/services/lab-reports" className="hover:text-sky-300 transition-colors">• Medical & Forensic Lab Reports</Link></li>
               <li><Link to="/services/corporates" className="hover:text-sky-300 transition-colors">• Services to Corporates</Link></li>
             </ul>
           </div>
