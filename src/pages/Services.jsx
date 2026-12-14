@@ -8,16 +8,18 @@ import {
 const Services = () => {
   const { category } = useParams();
   const navigate = useNavigate();
-  const [activeCategory, setActiveCategory] = useState(category || 'death-review');
+  const [activeCategory, setActiveCategory] = useState(category || 'hospitals');
 
   useEffect(() => {
-    const targetId = category || 'death-review';
-    setActiveCategory(targetId);
-    
-    // Smooth scroll to the target category section without using '#' in URL
-    const elem = document.getElementById(targetId);
-    if (elem) {
-      elem.scrollIntoView({ behavior: 'smooth' });
+    if (category) {
+      setActiveCategory(category);
+      const elem = document.getElementById(category);
+      if (elem) {
+        elem.scrollIntoView({ behavior: 'smooth' });
+      }
+    } else {
+      setActiveCategory('hospitals');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   }, [category]);
 
