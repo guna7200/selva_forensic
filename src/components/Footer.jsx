@@ -122,12 +122,9 @@ const Footer = () => {
 
         </div>
 
-        {/* Disclaimer */}
+        {/* Bottom Bar */}
         <div className="mt-12 pt-6 border-t border-[#0ea5e9]/30 text-[11px] text-sky-100 leading-relaxed font-medium">
-          <p className="mb-2">
-            <span className="font-bold text-white">LEGAL DISCLAIMER:</span> Information provided by Consult Medico Legal is intended strictly for expert opinion, case reconstruction, and medico legal consultation purposes. Online consultations are conducted securely with strict confidentiality standards across India.
-          </p>
-          <div className="flex flex-col sm:flex-row justify-between items-center gap-3 pt-4 text-sky-200">
+          <div className="flex flex-col sm:flex-row justify-between items-center gap-3 text-sky-200">
             <div>
               © {new Date().getFullYear()} CONSULT MEDICO LEGAL. All Rights Reserved.
             </div>
