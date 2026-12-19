@@ -132,9 +132,9 @@ const Footer = () => {
               © {new Date().getFullYear()} CONSULT MEDICO LEGAL. All Rights Reserved.
             </div>
             <div className="flex gap-4">
-              <span>Privacy Policy</span>
+              <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
               <span>•</span>
-              <span>Terms of Consultation</span>
+              <Link to="/disclaimer-policy" className="hover:text-white transition-colors">Disclaimer Policy</Link>
             </div>
           </div>
         </div>

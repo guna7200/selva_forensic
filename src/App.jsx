@@ -7,6 +7,8 @@ import AboutUs from './pages/AboutUs';
 import Services from './pages/Services';
 import Founder from './pages/Founder';
 import ContactUs from './pages/ContactUs';
+import DisclaimerPolicy from './pages/DisclaimerPolicy';
+import PrivacyPolicy from './pages/PrivacyPolicy';
 
 // Scroll to top on page change
 const ScrollToTop = () => {
@@ -33,6 +35,8 @@ function App() {
             <Route path="/services/:category" element={<Services />} />
             <Route path="/founder" element={<Founder />} />
             <Route path="/contact" element={<ContactUs />} />
+            <Route path="/disclaimer-policy" element={<DisclaimerPolicy />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           </Routes>
         </main>
         <Footer />
